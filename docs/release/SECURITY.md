@@ -58,16 +58,12 @@ copyright notices are not private user paths and remain intact.
 
 ## Before any publication or live-image distribution
 
-### Static portfolio release exception
+### Static portfolio release
 
-The proposed manually triggered Pages workflow publishes only audited
-`dist/replay/` files, without a server, upload receiver, authentication or model
-calls. An explicit [scoped release policy](STATIC-RELEASE-POLICY.md) accepts the
-currently unpatched, development-only picomatch advisory for a trusted-main
-static build. This is not a resolved vulnerability. The full npm audit stays
-active and visibly failing. New advisories, production findings, audit errors,
-failed tests, browser checks, privacy or artifact verification block publication.
-It does not authorize deploying the local API or changing live isolation.
+GitHub [withdrew GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) on November 18, 2026.
+The [manual workflow](../../.github/workflows/pages-replay.yml) requires successful full and production-only audits. Any audit failure blocks upload. Only the deployment job has Pages and OIDC write permissions.
+
+### Live image distribution
 
 Approve [project licensing](../../LICENSE-DECISION.md), rights to reviewed evidence,
 and final source/export policy. Resolve the [audit blockers](AUDIT.md). The reference

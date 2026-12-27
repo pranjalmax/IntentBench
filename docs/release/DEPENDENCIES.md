@@ -1,44 +1,15 @@
-# Dependency remediation — November 17, 2026
+# Dependency security history
 
-Scope: the public-source edition only. Frozen benchmarks, verifier profile/gate,
-experimental trajectories and measured results were not changed or rerun.
+GitHub [withdrew GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) on November 18, 2026.
+The November 17 picomatch finding no longer requires a release exception.
 
-## Current unresolved finding: picomatch repeated extglobs
+The subsequent lockfile refresh addressed six separate development advisories
+within the existing supported ranges. Both npm audits returned zero findings.
 
-**Reviewed November 17, 2026:** [GHSA-fc5q-39xc-vjpf / CVE-2026-112366](https://github.com/advisories/GHSA-fc5q-39xc-vjpf)
-affects picomatch `<=4.0.7`, including the installed deduplicated **4.0.7**.
-The advisory lists **no patched version**. Repeated single-branch extglob patterns
-can produce exponential regular-expression backtracking and event-loop denial of
-service. This is a real unresolved high-severity development-tool risk.
-
-The latest full registry report contains **13 high affected package entries for
-this one advisory**, including inherited peer exposure through jest-dom; earlier
-reports contained 12. These are not 13 independent CVEs. Every affected lockfile
-node is `dev: true`; `npm audit --omit=dev` reports zero vulnerabilities.
-
-| Installed development chain                               | Installed versions              |
-| --------------------------------------------------------- | ------------------------------- |
-| root → Vite → picomatch                                   | 8.3.4 → 4.0.7                   |
-| root → Vitest → picomatch / tinyglobby / Vite             | 4.1.12 → 4.0.7 / 0.2.17 / 8.3.4 |
-| root → @vitejs/plugin-react → Vite                        | 6.1.2 → 8.3.4                   |
-| root → typescript-eslint → typescript-estree → tinyglobby | 8.73.0 → 8.73.0 → 0.2.17        |
-| tinyglobby → fdir → picomatch; tinyglobby → picomatch     | 0.2.17 → 6.5.0 → 4.0.7          |
-| root → jest-dom → Vitest (peer exposure)                  | 7.0.1 → 4.1.12                  |
-
-The other inherited entries are the matching `@typescript-eslint/eslint-plugin`,
-`parser`, `type-utils` and `utils` packages. Checked newer Vite 8.3.8 and Vitest
-5.1.0 still request picomatch `^4.0.7`; an upgrade is not a verified fix. npm's
-suggested older toolchains are not adopted. The open
-[upstream PR #194](https://github.com/micromatch/picomatch/pull/194) explicitly does
-not address all repeated-extglob cases and is not used as an unofficial patch.
-
-No dependencies, overrides or production behavior are changed by the manual
-release workflow. The full `npm audit` remains active and fails with its real
-exit code. The [static-only release policy](STATIC-RELEASE-POLICY.md) records the
-trust boundary, automated fail-closed exception checks and residual risk. It
-does not apply to live verification, a public build service, unreviewed PR content
-or new advisories. Recheck upstream before each publication; remove the exception
-when a compatible verified patch can be adopted.
+- cross-spawn 7.0.6 → 7.1.1 through ESLint for three Windows injection advisories
+- minimatch 11.0.9 → 11.0.10 through ESLint and typescript-eslint for matcher cache integrity
+- parse5 8.0.1 → 8.1.1 through jsdom for malformed input handling
+- Vite 8.3.4 → 8.3.7 for network-exposed development servers
 
 ## Historical minimatch globparts remediation
 

@@ -70,10 +70,9 @@ live uploads, proxy routes, environment credentials or model connections.
 The existing source CI only builds, tests and audits. The separate
 [manual release workflow](../../.github/workflows/pages-replay.yml) is guarded to
 this repository's `main` branch, validates the static artifact and uses a dedicated
-Pages deployment job. It has no automatic trigger or custom inputs. It is not
-dispatched by this change and does not enable Pages. Read the
-[scoped security policy and activation prerequisites](STATIC-RELEASE-POLICY.md)
-before any future deployment. A content security policy restricts
+Pages deployment job. It has no automatic trigger or custom inputs. Both `npm audit` and `npm audit --omit=dev` must pass before the final artifact check and upload. Deployment requires successful validation and uses only that run and attempt’s artifact. After approval, restrict the `github-pages` environment to main, select GitHub Actions as the Pages source and dispatch the workflow on main.
+
+A content security policy restricts
 scripts, styles, fonts and data connections to self and disallows form submission,
 objects and external base URLs. No arbitrary historical command is executed.
 

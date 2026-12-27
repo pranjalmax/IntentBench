@@ -1,4 +1,4 @@
-name: Static REPLAY release (manual, reviewed dev risk)
+name: Static REPLAY release (manual)
 
 on:
   workflow_dispatch:
@@ -36,10 +36,8 @@ jobs:
       - run: npm run test:replay-browser
       - run: npm run audit:public
       - run: npm ls --all
-      - name: Production dependency audit (no exceptions)
-        run: npm audit --omit=dev
-      - name: Full findings and narrow reviewed development-risk policy
-        run: npm run audit:scoped-release
+      - run: npm audit
+      - run: npm audit --omit=dev
       # Last command before upload: no unchecked artifact can reach deployment.
       - name: Verify final static artifact integrity and privacy
         run: npm run audit:replay
@@ -49,25 +47,6 @@ jobs:
           path: dist/replay
           include-hidden-files: true # The audited .nojekyll file only.
           retention-days: 1
-
-  full-audit:
-    name: Full npm audit (unresolved findings remain visible)
-    if: github.repository == 'pranjalmax/IntentBench' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: read
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.sha }}
-          persist-credentials: false
-          fetch-depth: 1
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 22.20.0
-      - run: npm ci --ignore-scripts --strict-peer-deps --no-audit --no-fund
-      - run: npm audit
 
   deploy:
     name: Publish verified static REPLAY only
