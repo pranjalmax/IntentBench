@@ -582,12 +582,12 @@
     },
     {
       "path": "packages/product-web/src/research.tsx",
-      "sha256": "e3a1593f9ffd3fef994868d2703da9afcae2d90c721666f1614f88265a7eb16a",
+      "sha256": "9e60634aba122f527f430a89eed308d460c43511c32e09e8fa0007b310fe7adb",
       "canonicalText": true
     },
     {
       "path": "packages/product-web/src/styles.css",
-      "sha256": "197ca4461b79fcdedd18c0a085fe61c60b36399f0c511f5b53c5b3b09e511ccc",
+      "sha256": "ff6437d6e6e005b3107ddc8904afad05e71046d6c2f31e933d534a645140750e",
       "canonicalText": true
     },
     {
@@ -602,7 +602,7 @@
     },
     {
       "path": "packages/product-web/src/workbench.tsx",
-      "sha256": "10c0e60454a9981ae152fe76c8b726f7bc19977893bf23e593c33c51e9976287",
+      "sha256": "2bbafd2f60cfe3d2e09f6068087b382270f5f69c1ccd99d26ae013cb829faea3",
       "canonicalText": true
     },
     {
@@ -743,7 +743,7 @@
     {
       "path": "scripts/replay-browser.mjs",
       "canonicalText": true,
-      "sha256": "9f2dae9e373c913e04ad66ce69f55aa7e291df5a853945492ace92405c9f1f2f"
+      "sha256": "5d1dd82c145de5e0fc295e930fd392d3cc5a0e61bf28713c81f499d866e53cef"
     },
     {
       "path": "third-party/NOTICES.md",

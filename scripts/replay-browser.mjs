@@ -81,6 +81,25 @@ try {
     assert.match(await page.title(), /IntentBench/);
     await page.getByRole("heading", { name: "Equal accuracy. Different errors." }).waitFor();
     assert.equal(await page.locator(".research-table tbody tr").count(), 12);
+    const shortcuts = page.getByRole("navigation", { name: "Explore recorded evidence" });
+    await shortcuts.getByRole("link", { name: "Comparison" }).press("Enter");
+    await page.locator("#comparison:focus").waitFor();
+    const scores = await page
+      .locator(".paired-arms .research-score")
+      .evaluateAll((nodes) => nodes.map((node) => node.getBoundingClientRect().top));
+    assert.equal(scores.length, 2);
+    assert.equal(scores[0], scores[1]);
+    assert.ok(
+      await page
+        .locator(".candidate-results")
+        .evaluate((node) => node.scrollWidth <= node.clientWidth),
+    );
+    await shortcuts.getByRole("link", { name: "Trajectories" }).press("Enter");
+    await page.locator("#trajectories:focus").waitFor();
+    await shortcuts.getByRole("button", { name: "Verification report" }).press("Enter");
+    await page.getByText("Recorded verdict", { exact: false }).first().waitFor();
+    assert.equal(await page.locator(".recorded-verdict span").innerText(), evidence.review.verdict);
+    await page.getByRole("button", { name: "Research archive", exact: true }).click();
     await page
       .getByLabel("Recorded study", { exact: true })
       .selectOption("hard-dev-verification-baseline");
@@ -125,6 +144,12 @@ try {
     const trail = page.getByRole("navigation", { name: "Requirement evidence trail" });
     await trail.getByRole("link").nth(1).click();
     await trail.getByRole("link").nth(2).click();
+    await page
+      .getByRole("heading", {
+        name: evidence.review.requirements[1].id + " · Collected evidence",
+        exact: true,
+      })
+      .waitFor();
     for (const format of ["JSON", "Markdown"]) {
       const download = page.waitForEvent("download");
       await page.getByRole("link", { name: format, exact: true }).click();
