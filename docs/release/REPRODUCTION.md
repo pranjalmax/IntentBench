@@ -51,5 +51,5 @@ scripts are disabled during dependency installation.
 The workflow passed on GitHub's Ubuntu runner at the preceding cleanup-fix commit
 ([run 41023529593](https://github.com/pranjalmax/IntentBench/actions/runs/41023529593)).
 Check the [Actions page](https://github.com/pranjalmax/IntentBench/actions) for the
-run corresponding to the current commit. The repository remains private; local
+run corresponding to the current commit. The public [REPLAY demo](STATIC-REPLAY.md) uses a separate manual workflow. Local
 installation results and remaining limits are recorded in the [audit](AUDIT.md).

@@ -89,8 +89,7 @@ before being reported fully audit-clean. Local installation checks are distinct 
 
 - Third-party and model-output publication rights remain subject to applicable
   upstream/account terms; the project MIT grant does not replace those terms.
-- Source publication is complete. Website deployment requires separate approval;
-  the static REPLAY feature does not deploy or enable Pages.
+- The [public demo](https://pranjalmax.github.io/IntentBench/) serves only static REPLAY evidence. Live verification remains local.
 - Exact pinned live-image distribution, SBOM/CVE/notice review and fresh isolated
   live execution were not performed. A rebuilt image may not match and is refused.
 - Optional-platform notice coverage and absent top-level dependency notices are

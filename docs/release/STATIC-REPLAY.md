@@ -1,7 +1,8 @@
 # Static REPLAY edition
 
-Target: `https://pranjalmax.github.io/IntentBench/`. This feature prepares the site;
-it does not enable Pages, merge a PR, dispatch deployment or publish a website.
+[Open the read-only demo](https://pranjalmax.github.io/IntentBench/). The [first successful deployment](https://github.com/pranjalmax/IntentBench/actions/runs/52146462171)
+published the verified static artifact from commit `280ef5e`. Browsing recorded
+evidence never starts a verification job.
 
 Actual preview captures: [desktop](assets/replay-desktop.png) · [mobile](assets/replay-mobile.png).
 
@@ -60,17 +61,16 @@ The artifact audit checks every generated file against the static layout, reject
 links/unexpected file classes, scans text for credential/personal-path patterns,
 verifies generated data hashes and matches exports to their original evidence pins.
 
-## Deployment boundary after separate approval
+## Deployment boundary
 
-Enable GitHub Pages only after review. Publish **only** `dist/replay/` through a
-separate reviewed Pages workflow. Do not publish the parent `dist/` directory:
+GitHub Pages serves only `dist/replay/`. Do not publish the parent `dist/` directory:
 it also contains the compiled local service. Do not enable serverless functions,
 live uploads, proxy routes, environment credentials or model connections.
 
 The existing source CI only builds, tests and audits. The separate
 [manual release workflow](../../.github/workflows/pages-replay.yml) is guarded to
 this repository's `main` branch, validates the static artifact and uses a dedicated
-Pages deployment job. It has no automatic trigger or custom inputs. Both `npm audit` and `npm audit --omit=dev` must pass before the final artifact check and upload. Deployment requires successful validation and uses only that run and attempt’s artifact. After approval, restrict the `github-pages` environment to main, select GitHub Actions as the Pages source and dispatch the workflow on main.
+Pages deployment job. It has no automatic trigger or custom inputs. Both `npm audit` and `npm audit --omit=dev` must pass before the final artifact check and upload. Deployment requires successful validation and uses only that run and attempt’s artifact. GitHub Actions is the Pages source. The `github-pages` environment allows only the `main` branch and no tags.
 
 A content security policy restricts
 scripts, styles, fonts and data connections to self and disallows form submission,

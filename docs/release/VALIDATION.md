@@ -115,8 +115,8 @@ the repository's Actions run for the hosted result of each commit.
   of all possible sensitive information. Ignored credential stores were excluded
   opaquely and never opened for this audit.
 - The owner-approved [MIT License](../../LICENSE) is applied with the provided
-  copyright notice. Separate publication approval and applicable third-party or
-  model-output rights review are still required.
+  copyright notice. The source and [static demo](STATIC-REPLAY.md) are public. Further
+  redistribution remains subject to applicable third-party and model-output terms.
 
 Both historical final scores remain **V0 8/12 and A1.1 8/12**. No experimental
 trajectory, benchmark, gate, prompt or result was tuned or rerun.

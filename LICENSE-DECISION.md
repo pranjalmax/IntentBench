@@ -10,7 +10,7 @@ remains enabled to prevent accidental npm publication; it does not change the
 license grant. The neutral local Git export identity is not the copyright owner.
 
 This records the owner's licensing instruction. The source repository was later
-published with separate owner approval; website deployment still requires approval.
+published with separate owner approval. The [static demo](https://pranjalmax.github.io/IntentBench/) is also public.
 Reference: [MIT at OSI](https://opensource.org/license/mit).
 
 ## Third-party boundaries
