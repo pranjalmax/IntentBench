@@ -47,17 +47,17 @@
     },
     {
       "path": "LICENSE-DECISION.md",
-      "sha256": "6570c17a55d717f5af0fb12a52a03ad43cf23728dca0d317ae991ed9b842f9d5",
+      "sha256": "20385f2987996ac1e1b39d2508dfe93aa8ae43ad804528b5bc08578eed82e191",
       "canonicalText": true
     },
     {
       "path": "README.md",
-      "sha256": "3485309907ae02e7dbb9ef7003dfa0d62da371fddb21966f4a75e45dd83be051",
+      "sha256": "c2487596e7ebcee8b25b0e78a463107f47990b77448c8bd0312960abe6009dc7",
       "canonicalText": true
     },
     {
       "path": "RELEASE-NOTES.md",
-      "sha256": "89750d9f55d4a1390c31a4ad596b4fb6b55940127419ab6a76aaa72aec833501",
+      "sha256": "488f26e9043a12981dae82c6cd6cc8344957df7867b3189eb44afdae17e3a5bf",
       "canonicalText": true
     },
     {
@@ -72,17 +72,17 @@
     },
     {
       "path": "docs/release/AUDIT.md",
-      "sha256": "0932ee49fa6cf92b6eacf120afb869a7601b218aaf29fc75384ab7a34eca54cd",
+      "sha256": "bfc8d4f49eb25c107d75ec7f973fa251903c738a2399bfe8490dab959ae31ad3",
       "canonicalText": true
     },
     {
       "path": "docs/release/DEMO.md",
-      "sha256": "59a3a49668f6f26bfeec7f0fe563479229edfc7f2d7fee2d5e667846d171cf97",
+      "sha256": "652f87a05cdf27bf5d272f94080e9e074d69f7bfd2b09bc75731dd8d68f9debb",
       "canonicalText": true
     },
     {
       "path": "docs/release/DEPENDENCIES.md",
-      "sha256": "15b24855a10bb51cd8d92a6e28412d181c6d52a300cd74f243ee7832a8de097d",
+      "sha256": "4e310ac804127467b50b5b3ad7ed1070b9bec93d9082dc0876d211f07db9ce4c",
       "canonicalText": true
     },
     {
@@ -92,7 +92,7 @@
     },
     {
       "path": "docs/release/REPRODUCTION.md",
-      "sha256": "8d15a863354e44ef6e337e227e6e963d8c6cd58a802eece14f4539cb3ed62e69",
+      "sha256": "c0e1fd4667ffce258b35ab0d3e38981f2ec32258f95483bb7c4f4a5660085815",
       "canonicalText": true
     },
     {
@@ -113,11 +113,11 @@
     {
       "path": "docs/release/STATIC-REPLAY.md",
       "canonicalText": true,
-      "sha256": "f1fa3ba6d05a557eda834cb1c8068016038d1c0e1abcb53b695e9d5492b83bae"
+      "sha256": "e2835572329d9b7a75c6a79fe19351a483bed9c3a6fcce11c543e9a2630a4768"
     },
     {
       "path": "docs/release/VALIDATION.md",
-      "sha256": "b70db8bfedae5f18990bbcc477b234ed44cd5b806a8ad7a987e3d066db29dbdd",
+      "sha256": "301bb3ced8f5ab79dbde81f768bf0ec29d2e06e932fae5f2f0e9af9312877dd3",
       "canonicalText": true
     },
     {
@@ -717,17 +717,17 @@
     },
     {
       "path": "scripts/public-audit-lib.mjs",
-      "sha256": "7f858c39cc60dfec290ea1b899f179e785e63656e36717f1b569b6bce324c259",
+      "sha256": "aa6a28dfa4499eb26defbc73b1fc371907960cbd9b50165514bee4c49eb22292",
       "canonicalText": true
     },
     {
       "path": "scripts/public-audit.mjs",
-      "sha256": "3435a0c0c1878f6884b571204771233821a1a8ae48400f3d9b933317845e367c",
+      "sha256": "58e4529c3fb31135023711dbff88a4f9a2f13df3a1680fab95df7f2a13947552",
       "canonicalText": true
     },
     {
       "path": "scripts/public-audit.test.mjs",
-      "sha256": "39182ac7b766f575fde26dff7aa120f4d719406ea46db2c4396f7080e36db904",
+      "sha256": "c4c76bb54fe67efa74bae5e5a4bbf36a9530b53f331de01d4c0bd73249ab02d7",
       "canonicalText": true
     },
     {

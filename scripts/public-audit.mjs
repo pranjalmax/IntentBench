@@ -5,6 +5,7 @@ import process from "node:process";
 import { readVerifiedFile } from "../dist/packages/product-service/src/read-only-files.js";
 import { frozenA11Profile } from "../dist/packages/product-core/src/verifier-adapter.js";
 import {
+  publicAuditReport,
   isPublishablePath,
   scanText,
   localLinks,
@@ -87,6 +88,18 @@ assert.equal((await json("package-lock.json")).packages[""].license, "MIT");
 assert.equal(manifest.projectLicense, "MIT");
 assert.equal(license.projectLicense, "MIT");
 await bytes("LICENSE", "2b51bd91af843169fbef4e3e9d0d9d2cd50b2f1f085f77875b575b3ff3885a33", true);
-process.stdout.write(
-  `${JSON.stringify({ status: "PASS_WITH_PUBLICATION_BLOCKERS", allowlistedFiles: expected.length, checkedLocalLinks: links, researchPins: research.files.length, reviewedTraces: evidence.traces.length, evidenceArtifacts: evidence.assets.length, privacyFindings: findings, lockedDependencies: license.packages.length, frozenA11BytesMatch: true, finalAccuracy: { V0: "8/12", A11: "8/12" }, projectLicense: "MIT", publicationApproved: false, scope: "Git-visible source and reviewed evidence; no Docker/model calls or ignored credential inspection" }, null, 2)}\n`,
-);
+const report = publicAuditReport({
+  allowlistedFiles: expected.length,
+  checkedLocalLinks: links,
+  researchPins: research.files.length,
+  reviewedTraces: evidence.traces.length,
+  evidenceArtifacts: evidence.assets.length,
+  privacyFindings: findings,
+  lockedDependencies: license.packages.length,
+  frozenA11BytesMatch: true,
+  finalAccuracy: { V0: "8/12", A11: "8/12" },
+  projectLicense: "MIT",
+  scope:
+    "Git-visible source and reviewed evidence; no Docker/model calls or ignored credential inspection",
+});
+process.stdout.write(JSON.stringify(report, null, 2) + "\n");

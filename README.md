@@ -4,9 +4,14 @@
 
 ### Trace the verdict. Inspect the evidence.
 
+**[Open the interactive demo](https://pranjalmax.github.io/IntentBench/)**
+
+Explore recorded research and a saved verification report in read-only REPLAY.
+No installation, uploads or live AI verification.
+
 A local verification workbench · public source · MIT licensed
 
-[Setup](docs/release/SETUP.md) · [Demo](docs/release/DEMO.md) · [Research](docs/release/RESEARCH.md) · [Security](docs/release/SECURITY.md)
+[Setup](docs/release/SETUP.md) · [Demo script](docs/release/DEMO.md) · [Research](docs/release/RESEARCH.md) · [Security](docs/release/SECURITY.md)
 
 </div>
 
@@ -21,7 +26,6 @@ Both npm audits reported zero vulnerabilities after the dependency refresh.
 The manual Pages workflow requires both audits to pass before upload.
 See the dated [dependency report](docs/release/DEPENDENCIES.md),
 [release audit](docs/release/AUDIT.md) and [CI runs](https://github.com/pranjalmax/IntentBench/actions).
-The source repository is public. Enabling Pages and running deployment require separate approval.
 
 ## Static portfolio demo — REPLAY
 
@@ -36,8 +40,7 @@ npm run replay:build
 npm run replay:preview
 ```
 
-Open <http://127.0.0.1:4336/IntentBench/>. The proposed Pages address is
-`https://pranjalmax.github.io/IntentBench/`; this change does **not** deploy it.
+For a local preview, open <http://127.0.0.1:4336/IntentBench/>.
 Only `dist/replay/` is deployable. It contains no API server, credentials,
 Docker/model connection or upload receiver. The original source snapshot and
 local run database are unavailable and explicitly labeled. Original evidence
@@ -118,4 +121,4 @@ the advanced system's failure. The original saved database is intentionally abse
 This independently initialized export contains no original Git objects, sealed
 oracles/truth/variants, authentication or private local database. Retrospective
 classifications in reviewed published results are historical evidence, not sealed
-truth source files. The GitHub repository is public; no deployment is included.
+truth source files. Only the static REPLAY edition is hosted on GitHub Pages.

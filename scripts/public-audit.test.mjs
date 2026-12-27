@@ -113,3 +113,19 @@ test("local links cannot escape the repository or introduce active schemes", () 
   ])
     assert.throws(() => resolveLocalLink(root, "docs/guide.md", target));
 });
+
+test("publication history is separate from audit success and rights clearance", () => {
+  const report = audit.publicAuditReport({ checkedLocalLinks: 12 });
+  assert.equal(report.status, "PASS");
+  assert.equal(report.checkedLocalLinks, 12);
+  assert.equal(Object.hasOwn(report, "publicationApproved"), false);
+  assert.deepEqual(report.recordedPublication, {
+    sourceRepository: "https://github.com/pranjalmax/IntentBench",
+    staticReplay: "https://pranjalmax.github.io/IntentBench/",
+  });
+  assert.deepEqual(report.scopeLimitations, {
+    thirdPartyRedistributionRights: "NOT_CLEARED_BY_AUDIT",
+    modelOutputRights: "NOT_CLEARED_BY_AUDIT",
+    liveDockerImageReview: "NOT_PERFORMED",
+  });
+});
