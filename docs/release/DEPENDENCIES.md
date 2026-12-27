@@ -1,9 +1,17 @@
-# Dependency remediation — November 17, 2026
+# Dependency security history
 
-Scope: the public-source edition only. Frozen benchmarks, verifier profile/gate,
-experimental trajectories and measured results were not changed or rerun.
+GitHub [withdrew GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) on November 18, 2026.
+The November 17 picomatch finding no longer requires a release exception.
 
-## Current refresh: minimatch globparts amplification
+The subsequent lockfile refresh addressed six separate development advisories
+within the existing supported ranges. Both npm audits returned zero findings.
+
+- cross-spawn 7.0.6 → 7.1.1 through ESLint for three Windows injection advisories
+- minimatch 11.0.9 → 11.0.10 through ESLint and typescript-eslint for matcher cache integrity
+- parse5 8.0.1 → 8.1.1 through jsdom for malformed input handling
+- Vite 8.3.4 → 8.3.7 for network-exposed development servers
+
+## Historical minimatch globparts remediation
 
 The November 17 pre-release audit found **nine moderate package entries** tracing
 to one advisory: [GHSA-g3hv-75wg-m249 / CVE-2026-118764](https://github.com/advisories/GHSA-g3hv-75wg-m249).
@@ -37,7 +45,7 @@ dependency graph. All lockfile changes are development-only, with production
 dependency versions preserved.
 
 Clean installation uses `npm ci --ignore-scripts --strict-peer-deps --no-audit --no-fund`.
-Full and production-only registry audits now return zero findings. No force,
+At that remediation check, full and production-only registry audits returned zero findings. No force,
 legacy-peer mode, advisory suppression or manually forced major override is used.
 The tested public dependency gate rejects both the original 10.2.6 and a vulnerable
 nested 11.0.0 copy. Lint/typecheck, full tests and the production build exercise

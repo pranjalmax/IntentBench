@@ -16,12 +16,12 @@ _Recorded genuine acceptance evidence—not a live session or a database preload
 into this export. COMPLETE is a verifier judgment, not guaranteed correctness._
 
 **Release status:** public GitHub source; the [MIT License](LICENSE) is
-approved and applied. The November 17 dependency refresh remediates minimatch's
-glob-pattern denial of service through compatible ESLint and typescript-eslint
-upgrades. Full and production-only npm audits report zero findings at that check.
+approved and applied. GitHub [withdrew GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) on November 18, 2026.
+Both npm audits reported zero vulnerabilities after the dependency refresh.
+The manual Pages workflow requires both audits to pass before upload.
 See the dated [dependency report](docs/release/DEPENDENCIES.md),
 [release audit](docs/release/AUDIT.md) and [CI runs](https://github.com/pranjalmax/IntentBench/actions).
-The source repository is public. Website deployment is a separate approval.
+The source repository is public. Enabling Pages and running deployment require separate approval.
 
 ## Static portfolio demo — REPLAY
 

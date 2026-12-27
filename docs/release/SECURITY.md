@@ -58,6 +58,13 @@ copyright notices are not private user paths and remain intact.
 
 ## Before any publication or live-image distribution
 
+### Static portfolio release
+
+GitHub [withdrew GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) on November 18, 2026.
+The [manual workflow](../../.github/workflows/pages-replay.yml) requires successful full and production-only audits. Any audit failure blocks upload. Only the deployment job has Pages and OIDC write permissions.
+
+### Live image distribution
+
 Approve [project licensing](../../LICENSE-DECISION.md), rights to reviewed evidence,
 and final source/export policy. Resolve the [audit blockers](AUDIT.md). The reference
 image recipe alone does not establish the pinned image ID, a complete image SBOM,

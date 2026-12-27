@@ -21,6 +21,11 @@
       "canonicalText": true
     },
     {
+      "path": ".github/workflows/pages-replay.yml",
+      "sha256": "5ee501fc92cfe66f5fd0b38ac582da88b5baf4f28c4d33c8b950baaf38939d2a",
+      "canonicalText": true
+    },
+    {
       "path": ".gitignore",
       "sha256": "1a8803d0f2507bf1c8c82e6ca283efa32ca79fd895b34d38aed3b03c525f0399",
       "canonicalText": true
@@ -47,7 +52,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "36eb3655e7b890421d7456d69fb01a531759550803c79b88353d6d49bf5139cb",
+      "sha256": "3485309907ae02e7dbb9ef7003dfa0d62da371fddb21966f4a75e45dd83be051",
       "canonicalText": true
     },
     {
@@ -67,7 +72,7 @@
     },
     {
       "path": "docs/release/AUDIT.md",
-      "sha256": "a9ee69fed9ef1a6a1b505fa4c89f8a522355e691e1a12e96b715a9fe5bd7ef98",
+      "sha256": "0932ee49fa6cf92b6eacf120afb869a7601b218aaf29fc75384ab7a34eca54cd",
       "canonicalText": true
     },
     {
@@ -77,7 +82,7 @@
     },
     {
       "path": "docs/release/DEPENDENCIES.md",
-      "sha256": "09298d3c8e258c7c2b7694e122e1493634e2e07d5b9a721bf724b54371d42de2",
+      "sha256": "15b24855a10bb51cd8d92a6e28412d181c6d52a300cd74f243ee7832a8de097d",
       "canonicalText": true
     },
     {
@@ -97,7 +102,7 @@
     },
     {
       "path": "docs/release/SECURITY.md",
-      "sha256": "f46e0489b71dd9e0e2e11d4048e5008d6996fa8343f9ddceb83dd835b14aa48e",
+      "sha256": "eba8764a04e91ccba9981a9f66031645c429a43df0a8403afcbcf2001249bee1",
       "canonicalText": true
     },
     {
@@ -108,7 +113,7 @@
     {
       "path": "docs/release/STATIC-REPLAY.md",
       "canonicalText": true,
-      "sha256": "ab97727b84890097f9d64d0be377b8fa996bc1e35da913bfb73412a88d75235c"
+      "sha256": "f1fa3ba6d05a557eda834cb1c8068016038d1c0e1abcb53b695e9d5492b83bae"
     },
     {
       "path": "docs/release/VALIDATION.md",
@@ -172,7 +177,7 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "96e02814c657ff58006acd812e6416c89a5e7dd4eb8461028a1446b4a8ed611f",
+      "sha256": "83f89d52c72ed500ee6e5dc98107270c16246f0511ba096a21517829ca9e61fa",
       "canonicalText": true
     },
     {
@@ -742,12 +747,12 @@
     },
     {
       "path": "third-party/NOTICES.md",
-      "sha256": "f53563bda7177aa2edb42e1256c13d64ff54e0ea3c64cc9016e204fbfd3667e1",
+      "sha256": "c511e743b8a9d4544769cc93515bf36c56b5401accf9280f0e6556175066f9fb",
       "canonicalText": true
     },
     {
       "path": "third-party/licenses.json",
-      "sha256": "ac047eab28a3f4628c22ea67b2fa0c415bca1e57d54c9d50d39061f91593b8e5",
+      "sha256": "04bacb0253aa4c56aa6aadd6c3e975b5b407335cb9f0c50eae7d6d72985e2912",
       "canonicalText": true
     },
     {
