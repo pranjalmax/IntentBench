@@ -72,7 +72,7 @@
     },
     {
       "path": "docs/release/AUDIT.md",
-      "sha256": "9042165a7cb1a9aa414aaa657270fbd9c636e42dbd68bf964f7f2472cf7e2015",
+      "sha256": "bfc8d4f49eb25c107d75ec7f973fa251903c738a2399bfe8490dab959ae31ad3",
       "canonicalText": true
     },
     {
@@ -717,17 +717,17 @@
     },
     {
       "path": "scripts/public-audit-lib.mjs",
-      "sha256": "7f858c39cc60dfec290ea1b899f179e785e63656e36717f1b569b6bce324c259",
+      "sha256": "aa6a28dfa4499eb26defbc73b1fc371907960cbd9b50165514bee4c49eb22292",
       "canonicalText": true
     },
     {
       "path": "scripts/public-audit.mjs",
-      "sha256": "3435a0c0c1878f6884b571204771233821a1a8ae48400f3d9b933317845e367c",
+      "sha256": "58e4529c3fb31135023711dbff88a4f9a2f13df3a1680fab95df7f2a13947552",
       "canonicalText": true
     },
     {
       "path": "scripts/public-audit.test.mjs",
-      "sha256": "39182ac7b766f575fde26dff7aa120f4d719406ea46db2c4396f7080e36db904",
+      "sha256": "c4c76bb54fe67efa74bae5e5a4bbf36a9530b53f331de01d4c0bd73249ab02d7",
       "canonicalText": true
     },
     {

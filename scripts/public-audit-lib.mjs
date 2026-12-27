@@ -109,3 +109,19 @@ export function resolveLocalLink(root, file, link) {
   );
   return absolute;
 }
+
+export function publicAuditReport(checks) {
+  return {
+    ...checks,
+    status: "PASS",
+    recordedPublication: {
+      sourceRepository: "https://github.com/pranjalmax/IntentBench",
+      staticReplay: "https://pranjalmax.github.io/IntentBench/",
+    },
+    scopeLimitations: {
+      thirdPartyRedistributionRights: "NOT_CLEARED_BY_AUDIT",
+      modelOutputRights: "NOT_CLEARED_BY_AUDIT",
+      liveDockerImageReview: "NOT_PERFORMED",
+    },
+  };
+}

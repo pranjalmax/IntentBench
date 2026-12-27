@@ -85,11 +85,24 @@ passed all source gates at the preceding cleanup-fix commit. Each dependency upd
 must also pass its own complete [Actions run](https://github.com/pranjalmax/IntentBench/actions)
 before being reported fully audit-clean. Local installation checks are distinct evidence.
 
-## Remaining blockers / scope limits
+## Reading the public audit report
+
+After all checks succeed, `npm run audit:public` reports `PASS` for the files
+in this checkout. A failed check exits with an error before printing the report.
+The former publication approval flag has been removed.
+
+`recordedPublication` lists the [public source](https://github.com/pranjalmax/IntentBench)
+and [read-only REPLAY demo](https://pranjalmax.github.io/IntentBench/) from the
+[completed release](https://github.com/pranjalmax/IntentBench/actions/runs/52146462171).
+These URLs record publication history. The offline checks do not probe availability
+or establish that the current checkout has been deployed.
+
+## Remaining scope limits
+
+`scopeLimitations` records what the audit leaves unverified.
 
 - Third-party and model-output publication rights remain subject to applicable
   upstream/account terms; the project MIT grant does not replace those terms.
-- The [public demo](https://pranjalmax.github.io/IntentBench/) serves only static REPLAY evidence. Live verification remains local.
 - Exact pinned live-image distribution, SBOM/CVE/notice review and fresh isolated
   live execution were not performed. A rebuilt image may not match and is refused.
 - Optional-platform notice coverage and absent top-level dependency notices are
