@@ -858,7 +858,7 @@
     },
     {
       "name": "@oxc-project/types",
-      "version": "0.154.0",
+      "version": "0.156.0",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -873,7 +873,7 @@
     },
     {
       "name": "@rolldown/binding-android-arm-eabi",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -883,7 +883,7 @@
     },
     {
       "name": "@rolldown/binding-android-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -893,7 +893,7 @@
     },
     {
       "name": "@rolldown/binding-darwin-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -903,7 +903,7 @@
     },
     {
       "name": "@rolldown/binding-darwin-x64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -913,7 +913,7 @@
     },
     {
       "name": "@rolldown/binding-freebsd-x64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -923,7 +923,7 @@
     },
     {
       "name": "@rolldown/binding-linux-arm-gnueabihf",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -933,7 +933,7 @@
     },
     {
       "name": "@rolldown/binding-linux-arm64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -943,7 +943,7 @@
     },
     {
       "name": "@rolldown/binding-linux-arm64-musl",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -953,7 +953,7 @@
     },
     {
       "name": "@rolldown/binding-linux-ppc64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -963,7 +963,7 @@
     },
     {
       "name": "@rolldown/binding-linux-s390x-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -973,7 +973,7 @@
     },
     {
       "name": "@rolldown/binding-linux-x64-gnu",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -983,7 +983,7 @@
     },
     {
       "name": "@rolldown/binding-linux-x64-musl",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -993,7 +993,7 @@
     },
     {
       "name": "@rolldown/binding-openharmony-arm64",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -1003,7 +1003,7 @@
     },
     {
       "name": "@rolldown/binding-win32-arm64-msvc",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -1013,7 +1013,7 @@
     },
     {
       "name": "@rolldown/binding-win32-x64-msvc",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": true,
@@ -1807,7 +1807,7 @@
     },
     {
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.1",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -1972,7 +1972,7 @@
     },
     {
       "name": "entities",
-      "version": "8.1.0",
+      "version": "9.0.0",
       "license": "BSD-2-Clause",
       "dev": true,
       "optional": false,
@@ -2822,7 +2822,7 @@
     },
     {
       "name": "minimatch",
-      "version": "11.0.9",
+      "version": "11.0.10",
       "license": "BlueOak-1.0.0",
       "dev": true,
       "optional": false,
@@ -2937,7 +2937,7 @@
     },
     {
       "name": "parse5",
-      "version": "8.0.1",
+      "version": "8.1.1",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -3061,7 +3061,7 @@
     },
     {
       "name": "postcss",
-      "version": "8.5.30",
+      "version": "8.5.32",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -3241,7 +3241,7 @@
     },
     {
       "name": "rolldown",
-      "version": "1.2.14",
+      "version": "1.2.18",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -3651,7 +3651,7 @@
     },
     {
       "name": "vite",
-      "version": "8.3.4",
+      "version": "8.3.7",
       "license": "MIT",
       "dev": true,
       "optional": false,
@@ -3660,7 +3660,7 @@
       "notices": [
         {
           "file": "LICENSE.md",
-          "sha256": "a47172e44a86a7e2cd1c16282341f7726ec60caafe3a6166fe3e0602005b6fa6"
+          "sha256": "a22152baa1aef74402443008e767e7c689a524c0909d19b0431d97f5ab066a13"
         }
       ]
     },

@@ -182,7 +182,7 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "96e02814c657ff58006acd812e6416c89a5e7dd4eb8461028a1446b4a8ed611f",
+      "sha256": "83f89d52c72ed500ee6e5dc98107270c16246f0511ba096a21517829ca9e61fa",
       "canonicalText": true
     },
     {
@@ -767,12 +767,12 @@
     },
     {
       "path": "third-party/NOTICES.md",
-      "sha256": "f53563bda7177aa2edb42e1256c13d64ff54e0ea3c64cc9016e204fbfd3667e1",
+      "sha256": "c511e743b8a9d4544769cc93515bf36c56b5401accf9280f0e6556175066f9fb",
       "canonicalText": true
     },
     {
       "path": "third-party/licenses.json",
-      "sha256": "ac047eab28a3f4628c22ea67b2fa0c415bca1e57d54c9d50d39061f91593b8e5",
+      "sha256": "04bacb0253aa4c56aa6aadd6c3e975b5b407335cb9f0c50eae7d6d72985e2912",
       "canonicalText": true
     },
     {
