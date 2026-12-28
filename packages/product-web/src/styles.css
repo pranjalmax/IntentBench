@@ -2926,12 +2926,9 @@ select:focus-visible {
     450 26px/1.25 "Source Serif 4 Variable",
     serif;
 }
-.data-table-scroll {
+.candidate-results {
   overflow: auto;
   margin: 0 32px;
-}
-.table-scroll-hint {
-  display: none;
 }
 .research-table {
   border-collapse: collapse;
@@ -3084,14 +3081,6 @@ select:focus-visible {
   }
 }
 @media (max-width: 1000px) {
-  .table-scroll-hint {
-    display: block;
-    font-size: 12px;
-    line-height: 1.7;
-    max-width: 50ch;
-    padding: 0 0 18px;
-    color: #5c533d;
-  }
   .settings-layout {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -3233,7 +3222,7 @@ select:focus-visible {
   .research-table-heading {
     padding: 22px 20px 12px;
   }
-  .data-table-scroll {
+  .candidate-results {
     margin: 0 20px;
   }
   .archive-provenance {
@@ -3256,5 +3245,291 @@ select:focus-visible {
   .trace-pagination .button {
     font-size: 11px;
     min-width: 0;
+  }
+}
+
+/* Recorded research and evidence */
+.page-heading.research-intro h1 {
+  white-space: normal;
+  text-wrap: balance;
+  max-width: 32ch;
+  margin-top: 8px;
+}
+.research-intro p {
+  max-width: 72ch;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #c8cdc4;
+}
+.replay-shell .research-intro {
+  margin-bottom: 12px;
+}
+.demo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+  border-bottom: 1px solid var(--line);
+}
+.demo-links :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--sage);
+  font-size: 14px;
+  font-weight: 650;
+}
+.demo-links :is(a, button)::after {
+  content: "↓" / "";
+  color: #e39072;
+}
+.demo-links button::after {
+  content: "→" / "";
+}
+.demo-links :is(a, button):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.research-page .library-toolbar {
+  align-items: center;
+}
+.research-page .search-field {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  gap: 16px;
+  min-width: 0;
+}
+.research-page select {
+  min-width: 0;
+}
+.research-page .read-only-label {
+  padding: 0;
+}
+.research-page :is(#comparison, #trajectories) {
+  scroll-margin-top: 18px;
+}
+.research-arms h3 span {
+  margin-left: 10px;
+  color: #475640;
+  font-weight: 550;
+}
+.candidate-field {
+  display: none;
+}
+.recorded-verdict {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  margin-right: 12px;
+  font-size: 12px;
+  color: #45583c;
+}
+.recorded-verdict span {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+.trace-nav {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.trace-nav a {
+  font-size: 13px;
+  font-weight: 650;
+  min-height: 40px;
+  border-bottom: 2px solid #84917a;
+}
+.trace-nav a:hover,
+.trace-nav a:focus-visible {
+  border-color: var(--rust);
+  color: var(--rust);
+}
+.trace-nav a > span {
+  font-size: 12px;
+}
+.trace-nav a + a::before {
+  content: "→" / "";
+  margin-right: 6px;
+  color: var(--rust);
+}
+@media (max-width: 1000px) {
+  .research-table,
+  .research-table tbody {
+    display: block;
+    min-width: 0;
+  }
+  .research-table thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .research-table tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 16px 0;
+    border-top: 1px solid var(--paper-line);
+  }
+  .research-table tbody :is(th, td) {
+    padding: 0;
+    border: 0;
+    font-size: 13px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .research-table tbody :is(th, td:nth-child(n + 4)) {
+    grid-column: 1/-1;
+    max-width: none;
+  }
+  .research-table th small {
+    display: inline;
+    margin-left: 10px;
+    font-size: 12px;
+  }
+  .candidate-field {
+    display: block;
+    font:
+      600 11px/1.6 "Manrope Variable",
+      sans-serif;
+    color: #515c4a;
+  }
+  .research-decision strong,
+  .research-decision span {
+    font-size: 12px;
+  }
+  .research-decision + .research-decision {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 760px) {
+  .replay-shell .topbar {
+    display: none;
+  }
+  .replay-shell .brand {
+    margin-bottom: 6px;
+  }
+  .replay-shell .main-content {
+    padding-top: 16px;
+  }
+  .replay-shell .sidebar nav button {
+    padding: 6px 0;
+    min-height: 38px;
+  }
+  .replay-shell .research-page {
+    gap: 12px;
+  }
+  .replay-shell .research-intro h1 {
+    font-size: clamp(26px, 7vw, 32px);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+  .research-intro p {
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .demo-links {
+    justify-content: space-between;
+    gap: 0 8px;
+  }
+  .demo-links :is(a, button) {
+    font-size: 12px;
+    gap: 3px;
+  }
+  .replay-shell .research-page .read-only-label,
+  .replay-shell .research-sheet .replay-stamp {
+    display: none;
+  }
+  .research-page .search-field {
+    gap: 8px;
+    font-size: 11px;
+  }
+  .research-sheet .book-heading {
+    padding: 18px 20px 10px;
+  }
+  .research-sheet .book-heading h2 {
+    font-size: 23px;
+  }
+  .research-sheet .book-heading p {
+    margin-top: 4px;
+  }
+  .research-conclusion {
+    padding: 12px 0;
+    margin: 0 20px 8px;
+  }
+  .research-conclusion h3 {
+    font-size: 22px;
+    text-wrap: balance;
+  }
+  .research-conclusion p {
+    font-size: 13px;
+    margin-top: 6px;
+  }
+  .paired-arms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .paired-arms section + section {
+    border: 0;
+    padding: 0;
+  }
+  .paired-arms section {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 3;
+    gap: 0;
+  }
+  .paired-arms h3 {
+    margin: 6px 0;
+    font-size: 14px;
+  }
+  .paired-arms h3 span {
+    display: block;
+    margin: 2px 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+  .paired-arms .research-score {
+    font-size: 36px;
+  }
+  .paired-arms .research-score span {
+    font-size: 11px;
+    display: inline;
+  }
+  .paired-arms dl {
+    margin: 10px 0 0;
+    display: grid;
+    grid-auto-rows: 1fr;
+  }
+  .paired-arms dl div {
+    display: block;
+    padding: 7px 0;
+  }
+  .paired-arms dd {
+    font-size: 14px;
+  }
+  .recorded-verdict {
+    margin: 0;
+  }
+  .replay-shell .dossier-header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .replay-shell .dossier-seal {
+    display: none;
+  }
+  .trace-nav {
+    gap: 6px;
+  }
+  .trace-nav a {
+    font-size: 12px;
+  }
+  .trace-nav a + a::before {
+    margin: 0;
   }
 }

@@ -514,6 +514,11 @@ export function EvidenceReport({
             {summary.blockers} blockers
           </p>
         </div>
+        {staticReplay && (
+          <strong className="recorded-verdict">
+            Recorded verdict <span>{report.review.verdict}</span>
+          </strong>
+        )}
         <span className="dossier-seal">
           <Icon name="shield" size={22} />
         </span>
@@ -685,7 +690,7 @@ export function EvidenceReport({
             aria-label={`Proof for ${requirement.id}`}
           >
             <div className="trace-section-heading">
-              <h3>Proof obligations</h3>
+              <h3>{requirement.id} · Proof obligations</h3>
               <span>Recorded review plan</span>
             </div>
             {obligations.length === 0 && (
@@ -766,7 +771,7 @@ export function EvidenceReport({
             aria-label={`Evidence for ${requirement.id}`}
           >
             <div className="trace-section-heading">
-              <h3>Collected evidence</h3>
+              <h3>{requirement.id} · Collected evidence</h3>
               <span>
                 {coverage.supporting} supporting · {coverage.contradicting} contradicting ·{" "}
                 {coverage.inconclusive} inconclusive
@@ -1103,8 +1108,9 @@ const pageTitles: Record<
     label: "Service settings",
   },
   research: {
-    title: "The research record.",
-    description: "A transparent account of what we measured—and what we did not improve.",
+    title: "Does passing the tests mean the code meets the spec?",
+    description:
+      "IntentBench checks whether code meets each requirement. Inspect the proof obligations and recorded evidence behind a verifier’s verdict.",
     label: "Research archive",
   },
 };
@@ -1159,6 +1165,7 @@ export function App() {
   }, []);
   const navigate = (id: string | null, requirementId?: string): void => {
     const url = new URL(window.location.href);
+    url.hash = "";
     url.searchParams.delete("view");
     if (!id) url.searchParams.set("view", "verification");
     url.searchParams.delete("requirement");
@@ -1185,6 +1192,7 @@ export function App() {
     requirementId?: string,
   ): void => {
     const url = new URL(window.location.href);
+    url.hash = "";
     url.searchParams.set("view", next);
     url.searchParams.delete("requirement");
     if (next === "source" && (id ?? runId ?? lastRunId))
@@ -1207,7 +1215,7 @@ export function App() {
     }
   };
   return (
-    <div className="app-shell">
+    <div className={staticReplay ? "app-shell replay-shell" : "app-shell"}>
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -1311,14 +1319,14 @@ export function App() {
             {modeUnavailable
               ? "Execution mode unavailable; uploads remain disabled."
               : staticReplay
-                ? "PUBLIC REPLAY — authentic recorded evidence. No live verification or uploads."
+                ? "Read-only REPLAY · No live verification or uploads."
                 : liveEnabled === true
                   ? "Live mode enabled. New verification requires the pinned isolated runtime and dedicated authentication."
                   : liveEnabled === false
                     ? "Recorded-only edition — research is REPLAY; no model execution is enabled."
                     : "Checking execution mode; uploads remain disabled."}
           </p>
-          <header className="page-heading">
+          <header className={page === "research" ? "page-heading research-intro" : "page-heading"}>
             <div>
               <h1>
                 {page !== "verification"
@@ -1375,6 +1383,7 @@ export function App() {
                   exports={downloads}
                   onRequirementChange={(id) => {
                     const url = new URL(window.location.href);
+                    url.hash = "";
                     url.searchParams.set("requirement", id);
                     window.history.replaceState({}, "", url);
                   }}
@@ -1397,7 +1406,7 @@ export function App() {
           ) : page === "settings" ? (
             <Settings />
           ) : page === "research" ? (
-            <Research />
+            <Research onReport={() => navigatePage("report")} />
           ) : runId ? (
             <RunView
               key={`${runId}:${requirement ?? ""}`}
